@@ -1,0 +1,16 @@
+name: Mi primer workflow
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  mensaje:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Mostrar mensaje en consola
+        run: echo "Hola Omar, GitHub Actions está funcionando correctamente"
